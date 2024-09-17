@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505558406983",
+    "project_id": "imagineai-2923f",
+    "storage_bucket": "imagineai-2923f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505558406983:android:e7d7bd54b5c044ebd41e62",
+        "android_client_info": {
+          "package_name": "com.imagineai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfqH5c5nby6727xU0IOacOVFDnWyzY4fQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
