@@ -1,4 +1,10 @@
 {
   "name": "ImagineAI",
-  "displayName": "ImagineAI"
+  "displayName": "ImagineAI",
+  
+  "plugins": [
+    "@react-native-firebase/app",
+    "@react-native-firebase/auth",
+    "@react-native-google-signin/google-signin"
+  ]
 }

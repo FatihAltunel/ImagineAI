@@ -13,7 +13,6 @@ import {
   StyleSheet,
   useColorScheme,
 } from 'react-native';
-
 import {
   Colors,
   Header,

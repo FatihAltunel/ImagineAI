@@ -16,7 +16,6 @@ type HomeScreenRouteProp = RouteProp<RootStackParamList, 'Home'>;
 
 
 function HomeScreen({ route }: { route: HomeScreenRouteProp }): React.JSX.Element {
-  const { userName } = route.params;
     return (
       <SafeAreaView style={styles.safeArea}>
         <StatusBar/>
@@ -31,7 +30,7 @@ function HomeScreen({ route }: { route: HomeScreenRouteProp }): React.JSX.Elemen
             },
           ]}>
           <View style={styles.sectionTitle}>
-            <Text style={styles.sectionText}>Merhaba, {userName}</Text>
+            <Text style={styles.sectionText}>Merhaba</Text>
           </View>
           <View style={{flex: 2, backgroundColor: 'darkorange'}} />
           <View style={{flex: 3, backgroundColor: 'green'}} />
