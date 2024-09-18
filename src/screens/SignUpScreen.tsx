@@ -25,7 +25,7 @@ const SignUpScreen = ({ navigation }: Props) => {
         console.log(email);
         console.log(password);
         Alert.alert('User account created & signed in!');
-        navigation.navigate('Home');
+        navigation.navigate('SignIn');
       })
       .catch(error => {
         if (error.code === 'auth/email-already-in-use') {
@@ -67,6 +67,10 @@ const SignUpScreen = ({ navigation }: Props) => {
       <Button 
         title="Sign Up" 
         onPress={handleSignUp}  // Fonksiyonu burada çağır
+      />
+      <Button 
+        title="Do you have an account? Login" 
+        onPress={()=>navigation.navigate('SignIn')}  // Fonksiyonu burada çağır
       />
     </View>
   );

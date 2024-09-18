@@ -11,11 +11,26 @@ import {
 
 import { RouteProp } from '@react-navigation/native';
 import { RootStackParamList } from '../styles/types';
+import { LoginScreenNavigationProp } from '../styles/types';
+import auth from '@react-native-firebase/auth';
 
 type HomeScreenRouteProp = RouteProp<RootStackParamList, 'Home'>;
 
+interface Props {
+  navigation: LoginScreenNavigationProp;
+}
 
-function HomeScreen({ route }: { route: HomeScreenRouteProp }): React.JSX.Element {
+const SignOut = ({ navigation }: Props) => {
+  auth()
+  .signOut()
+  .then(() => {
+    navigation.navigate('SignIn')
+    Alert.alert('User signed out succesfully!');
+  });
+}
+
+
+function HomeScreen({navigation}: { route: HomeScreenRouteProp, navigation: LoginScreenNavigationProp }): React.JSX.Element {
     return (
       <SafeAreaView style={styles.safeArea}>
         <StatusBar/>
@@ -38,6 +53,10 @@ function HomeScreen({ route }: { route: HomeScreenRouteProp }): React.JSX.Elemen
         <Button
         title="Create an AI Image"
         onPress={() => Alert.alert('AI Image Creating...')}
+        />
+        <Button
+        title="Sign Out"
+        onPress={() => SignOut({ navigation })}
         />
       </SafeAreaView>
     );
